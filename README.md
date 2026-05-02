@@ -18,7 +18,7 @@
 
 ## ui5
 
-An SAP Fiori application, deploy
+An SAP Fiori application, deploy changes
 
 ### Starting the generated app
 
